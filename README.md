@@ -183,3 +183,5 @@ For best results, use a clear image containing one hand gesture. The confidence 
 ## Project Goal
 
 The main goal of this project is to build a classifier that recognizes the **Rock-Paper-Scissors hand gesture itself**, rather than relying on literal objects, text, watermarks, or class-specific backgrounds.
+
+_README polished with help from Claude._
